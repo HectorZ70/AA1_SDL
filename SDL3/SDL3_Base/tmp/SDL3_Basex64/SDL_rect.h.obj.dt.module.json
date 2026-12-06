@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\IrisLazaroCanet\\OneDrive - U.College of New Technologies SL\\Escriptori\\SDL3_Base\\tmp\\SDL3_Basex64\\SDL_rect.obj",
+            "outputs": [
+                "C:\\Users\\IrisLazaroCanet\\OneDrive - U.College of New Technologies SL\\Escriptori\\SDL3_Base\\tmp\\SDL3_Basex64\\SDL_rect.h.obj.dt.module.json",
+                "C:\\Users\\IrisLazaroCanet\\OneDrive - U.College of New Technologies SL\\Escriptori\\SDL3_Base\\tmp\\SDL3_Basex64\\SDL_rect.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
