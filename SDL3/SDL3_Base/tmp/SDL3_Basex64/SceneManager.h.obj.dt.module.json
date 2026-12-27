@@ -3,10 +3,10 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "C:\\Users\\PC\\Downloads\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\SceneManager.obj",
+            "primary-output": "C:\\Users\\PC\\Desktop\\AA1_SDL\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\SceneManager.obj",
             "outputs": [
-                "C:\\Users\\PC\\Downloads\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\SceneManager.h.obj.dt.module.json",
-                "C:\\Users\\PC\\Downloads\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\SceneManager.h.obj.dt.d.json"
+                "C:\\Users\\PC\\Desktop\\AA1_SDL\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\SceneManager.h.obj.dt.module.json",
+                "C:\\Users\\PC\\Desktop\\AA1_SDL\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\SceneManager.h.obj.dt.d.json"
             ],
             "requires": []
         }
