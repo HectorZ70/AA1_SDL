@@ -1,7 +1,6 @@
 #pragma once
 #include "Scene.h"
 #include "Test.h"
-#include "Flappy.h"
 
 class Gameplay : public Scene
 {
@@ -10,8 +9,8 @@ public:
 
 	void OnEnter() override
 	{
-		_objects.push_back(new Flappy());
-		//_objects.push_back(new Test());
+		_objects.push_back(new Test());
+		_objects.push_back(new Test());
 	}
 
 	void OnExit() override { Scene::OnExit(); }
