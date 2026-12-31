@@ -9,8 +9,8 @@ public:
 
 	void OnEnter() override
 	{
-		_objects.push_back(new Test());
-		_objects.push_back(new Test());
+		_objects.push_back(new ColorReflex());
+		//_objects.push_back(new Test());
 	}
 
 	void OnExit() override { Scene::OnExit(); }
