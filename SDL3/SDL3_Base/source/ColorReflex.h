@@ -2,35 +2,41 @@
 #include "Object.h"
 #include "InputManager.h"
 #include "RenderManager.h"
-#include <SDL3_ttf/SDL_ttf.h>
+//#include <SDL3_ttf/SDL_ttf.h>	//TEXT (sense font)
+#include <iostream>
 #include <string>
 
 class ColorReflex : public Object {
 private:
-	float timeLeft = 20000.f;		//20 segons (en ms)
-	float waitTime = 0.f;			//temps que falta per canviar de color
+	float timeLeft = 20000.f;
+	float waitTime = 0.f;
 	float reactionTime = 0.f;
 	bool colorChanged = false;
 	int score = 0;
 	Uint64 lastTicks = 0;
 	SDL_Color color = { 58, 134, 250, 255 };
-	TTF_Font* font = nullptr;
+	//TTF_Font* font = nullptr;		//TEXT
+	std::string lastStatus;			//PROVISIONAL: consola
 
 public:
 	ColorReflex() {
+		/* TEXT
 		TTF_Init();
 		font = TTF_OpenFont("resources/fonts/hyperspace.ttf", 64.f);
 		if (font == nullptr)
 			SDL_Log("No s'ha pogut carregar la font: %s", SDL_GetError());
+		*/
 
 		NewWait();
 		lastTicks = SDL_GetTicks();
 	}
 
+	/* TEXT
 	~ColorReflex() {
 		TTF_CloseFont(font);
 		TTF_Quit();
 	}
+	*/
 
 	void Update() override
 	{
@@ -38,7 +44,7 @@ public:
 		float dt = static_cast<float>(now - lastTicks);
 		lastTicks = now;
 
-		if (timeLeft <= 0.f)	//Joc acabat
+		if (timeLeft <= 0.f)
 			return;
 
 		Timer(dt);
@@ -46,7 +52,6 @@ public:
 		ChangeColor(dt);
 	}
 
-	//El temporitzador només corre quan el color ha canviat
 	void Timer(float dt) {
 		if (!colorChanged)
 			return;
@@ -63,7 +68,7 @@ public:
 			return;
 
 		if (!colorChanged) {
-			score -= 1;				//S'ha avançat
+			score -= 1;
 			return;
 		}
 
@@ -74,7 +79,7 @@ public:
 		else
 			score += 1;
 
-		colorChanged = false;		//Pausa el temporitzador
+		colorChanged = false;
 		NewWait();
 	}
 
@@ -92,10 +97,9 @@ public:
 	}
 
 	void NewWait() {
-		waitTime = 1000.f + SDL_rand(4001);		//Entre 1 i 5 segons
+		waitTime = 1000.f + SDL_rand(4001);
 	}
 
-	//Ni massa clar (el text és blanc), ni massa fosc, ni igual a l'anterior
 	SDL_Color RandomColor() {
 		SDL_Color c;
 		int brightness, difference;
@@ -114,6 +118,9 @@ public:
 		SDL_SetRenderDrawColor(RM->GetRenderer(), color.r, color.g, color.b, 255);
 		SDL_RenderClear(RM->GetRenderer());
 
+		PrintStatus();	//PROVISIONAL
+
+		/* TEXT
 		float height = static_cast<float>(RM->WINDOW_HEIGHT);
 		std::string message = colorChanged ? "Touch" : "Wait..";
 
@@ -123,8 +130,27 @@ public:
 		DrawText(std::to_string(score), height * 0.15f);
 		DrawText(message, height * 0.5f);
 		DrawText(std::to_string((int)SDL_ceilf(timeLeft / 1000.f)) + " s", height * 0.85f);
+		*/
 	}
 
+	//PROVISIONAL: mostra l'estat per consola nomes quan canvia
+	void PrintStatus() {
+		std::string message = colorChanged ? "Touch" : "Wait..";
+
+		if (timeLeft <= 0.f)
+			message = "Fin";
+
+		std::string status = message
+			+ " | Puntuacio: " + std::to_string(score)
+			+ " | Temps: " + std::to_string((int)SDL_ceilf(timeLeft / 1000.f)) + " s";
+
+		if (status != lastStatus) {
+			std::cout << status << std::endl;
+			lastStatus = status;
+		}
+	}
+
+	/* TEXT
 	//Dibuixa text blanc centrat horitzontalment
 	void DrawText(const std::string& text, float y) {
 		if (font == nullptr)
@@ -142,4 +168,5 @@ public:
 		SDL_DestroyTexture(texture);
 		SDL_DestroySurface(surface);
 	}
+	*/
 };

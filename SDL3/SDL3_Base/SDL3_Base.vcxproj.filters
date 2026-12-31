@@ -68,10 +68,10 @@
     <ClInclude Include="source\SceneManager.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ColorReflex.h">
+    <ClInclude Include="source\ColorReflex.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ColorReflexGame.h">
+    <ClInclude Include="source\ColorReflexGame.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

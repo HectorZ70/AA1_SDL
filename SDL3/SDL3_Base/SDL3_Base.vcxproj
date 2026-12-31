@@ -25,8 +25,8 @@
     <ClCompile Include="source\RenderManager.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="ColorReflex.h" />
-    <ClInclude Include="ColorReflexGame.h" />
+    <ClInclude Include="source\ColorReflex.h" />
+    <ClInclude Include="source\ColorReflexGame.h" />
     <ClInclude Include="source\Game.h" />
     <ClInclude Include="source\Gameplay.h" />
     <ClInclude Include="source\ImageObject.h" />

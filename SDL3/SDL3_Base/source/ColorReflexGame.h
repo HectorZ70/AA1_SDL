@@ -5,6 +5,6 @@
 class ColorReflexGame : public Gameplay {
 public:
 	void OnEnter() override {
-		_objects.push_back(new ColorReflex());
+		
 	}
 };
