@@ -25,6 +25,8 @@
     <ClCompile Include="source\RenderManager.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="source\Flappy.h" />
+    <ClInclude Include="source\FlappyGame.h" />
     <ClInclude Include="source\Game.h" />
     <ClInclude Include="source\Gameplay.h" />
     <ClInclude Include="source\ImageObject.h" />
