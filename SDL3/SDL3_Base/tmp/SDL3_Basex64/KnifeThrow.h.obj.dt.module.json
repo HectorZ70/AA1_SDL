@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\Usuari\\Documents\\Git\\AA1_SDL\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\KnifeThrow.h.obj.dt.obj",
+            "outputs": [
+                "C:\\Users\\Usuari\\Documents\\Git\\AA1_SDL\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\KnifeThrow.h.obj.dt.module.json",
+                "C:\\Users\\Usuari\\Documents\\Git\\AA1_SDL\\SDL3\\SDL3_Base\\tmp\\SDL3_Basex64\\KnifeThrow.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
